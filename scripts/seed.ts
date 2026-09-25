@@ -27,15 +27,15 @@ async function seedResumeTemplates(){
 
 async function seedResumeCategories(){
      // Read JSON file
-  const data = JSON.parse(fs.readFileSync('./prisma/seed/template-category.json', 'utf-8')) as ({name: string})[];
+     const data = JSON.parse(fs.readFileSync('./prisma/seed/template-category.json', 'utf-8')) as ({name: string})[];
 
-  // Insert all records
-  await db.resumeTemplateCategory.createMany({
-     data,
-     skipDuplicates: true
-  })
+     // Insert all records
+     await db.resumeTemplateCategory.createMany({
+          data,
+          skipDuplicates: true
+     })
 
-  console.log('✅ All Resume Template categories inserted from JSON file!');
+     console.log('✅ All Resume Template categories inserted from JSON file!');
 }
 
 async function main() {
@@ -47,8 +47,7 @@ async function main() {
      console.log("Seeding Finished!")
 }
 
-main()
-  .catch((e) => {
-    console.error(e);
-    process.exit(1);
-  })
+main().catch((e) => {
+     console.error(e);
+     process.exit(1);
+})
