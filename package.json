@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint .",
     "postinstall": "prisma generate && tailwindcss -i ./src/app/globals.css -o ./public/print.css --minify",
-    "database:seed": "tsx scripts/seed.ts"
+    "db:seed": "tsx scripts/seed.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
