@@ -33,7 +33,7 @@ export const generateMetadata = async({params}: LocalePageProps): Promise<Metada
     },
     description: t("desc"),
     authors: {
-      url: "https://github.com/ArsenGabrielyan",
+      url: "https://github.com/Arsen-2005",
       name: t("author")
     },
     applicationName: t("title"),
